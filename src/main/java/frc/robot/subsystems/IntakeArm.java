@@ -33,6 +33,10 @@ public class IntakeArm extends SubsystemBase {
         }
     }
 
+    public void stop(){
+        IntakeMotor.stopMotor();
+    }
+
     public boolean atAngle(double targetAngle){
         return Math.abs(targetAngle - getAngle()) <= AngleTolerance;    
     }
